@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 09:43:19 UTC",
+  "last_updated": "2026-12-13 15:16:14 UTC",
   "n_outputs": 182,
   "n_unclassified": 30,
   "n_with_abstract": 149,
@@ -121,6 +121,20 @@
       "n_themes": 2
     },
     {
+      "title": "Mapping multimorbidity in undergraduate medical education: a scoping review",
+      "year": 2026,
+      "journal": "Academic Medicine",
+      "type": "journal-article",
+      "doi": "10.1093/acamed/wvag253",
+      "url": "https://doi.org/10.1093/acamed/wvag253",
+      "network_authors": "Lindsey Pope",
+      "network_authors_school": "Lindsey Pope [School of Health and Wellbeing]",
+      "network_schools": "School of Health and Wellbeing",
+      "themes": "sotl-methods",
+      "theme_source": "auto",
+      "n_themes": 1
+    },
+    {
       "title": "Seeing ourselves in anatomy: Embedding equity, diversity, and inclusivity to transform learning in a UK BSc curriculum",
       "year": 2026,
       "journal": "Anatomical Sciences Education",
@@ -203,20 +217,6 @@
       "themes": "inclusion-wellbeing;teaching-practice;employability",
       "theme_source": "auto",
       "n_themes": 3
-    },
-    {
-      "title": "Mapping multimorbidity in undergraduate medical education: a scoping review",
-      "year": 2026,
-      "journal": "Academic Medicine",
-      "type": "journal-article",
-      "doi": "10.1093/acamed/wvag253",
-      "url": "https://doi.org/10.1093/acamed/wvag253",
-      "network_authors": "Lindsey Pope",
-      "network_authors_school": "Lindsey Pope [School of Health and Wellbeing]",
-      "network_schools": "School of Health and Wellbeing",
-      "themes": "sotl-methods",
-      "theme_source": "auto",
-      "n_themes": 1
     },
     {
       "title": "Geopolitics, international collaborations and publication ethics",

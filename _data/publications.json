@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 09:43:11 UTC",
+  "last_updated": "2026-12-13 15:16:01 UTC",
   "n_authors": 70,
   "n_publications": 1053,
   "n_sotl": 323,
@@ -756,6 +756,23 @@
       "is_sotl": false
     },
     {
+      "title": "Mapping multimorbidity in undergraduate medical education: a scoping review",
+      "year": 2026,
+      "month": 11,
+      "day": 1,
+      "pub_date": "2026-11-01",
+      "journal": "Academic Medicine",
+      "type": "journal-article",
+      "doi": "10.1093/acamed/wvag253",
+      "url": "https://doi.org/10.1093/acamed/wvag253",
+      "network_authors": "Lindsey Pope",
+      "network_authors_school": "Lindsey Pope [School of Health and Wellbeing]",
+      "network_orcids": "0000-0003-0899-9616",
+      "network_schools": "School of Health and Wellbeing",
+      "is_sotl": true,
+      "sotl_matched_on": "journal"
+    },
+    {
       "title": "Seeing ourselves in anatomy: Embedding equity, diversity, and inclusivity to transform learning in a UK BSc curriculum",
       "year": 2026,
       "month": 11,
@@ -1073,23 +1090,6 @@
       "network_schools": "School of Psychology and Neuroscience",
       "is_sotl": true,
       "sotl_matched_on": "keyword"
-    },
-    {
-      "title": "Mapping multimorbidity in undergraduate medical education: a scoping review",
-      "year": 2026,
-      "month": 8,
-      "day": 12,
-      "pub_date": "2026-08-12",
-      "journal": "Academic Medicine",
-      "type": "journal-article",
-      "doi": "10.1093/acamed/wvag253",
-      "url": "https://doi.org/10.1093/acamed/wvag253",
-      "network_authors": "Lindsey Pope",
-      "network_authors_school": "Lindsey Pope [School of Health and Wellbeing]",
-      "network_orcids": "0000-0003-0899-9616",
-      "network_schools": "School of Health and Wellbeing",
-      "is_sotl": true,
-      "sotl_matched_on": "journal"
     },
     {
       "title": "\"Like Solving a Puzzle\": Psychology Students' Experiences of Data Wrangling and Analysis",
