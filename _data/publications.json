@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13 15:16:01 UTC",
+  "last_updated": "2026-12-20 07:25:29 UTC",
   "n_authors": 70,
-  "n_publications": 1053,
-  "n_sotl": 323,
+  "n_publications": 1059,
+  "n_sotl": 327,
   "authors": [
     {
       "orcid_id": "0000-0002-0806-1081",
@@ -644,6 +644,19 @@
       "sotl_matched_on": "keyword"
     },
     {
+      "title": "Reducing the Hurdle – Launch of a New, Local Mentoring Scheme with a Mentee Focus and Participation",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "pub_date": "2026-12-09",
+      "type": "conference-paper",
+      "network_authors": "Tomoko Iwata",
+      "network_authors_school": "Tomoko Iwata [Scool of Medicine, Dentistry and Nursing]",
+      "network_orcids": "0000-0002-9634-9738",
+      "network_schools": "Scool of Medicine, Dentistry and Nursing",
+      "is_sotl": false
+    },
+    {
       "title": "Why early pathology input matters in biologically rich cancer trials",
       "year": 2026,
       "month": 12,
@@ -674,6 +687,20 @@
       "network_orcids": "0000-0002-2155-8658; 0000-0003-4496-6141",
       "network_schools": "School of Health & Wellbeing",
       "is_sotl": false
+    },
+    {
+      "title": "Developing Practice-ready Veterinary Graduates Through a Longitudinal Quality Improvement Curriculum",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "pub_date": "2026-12-02",
+      "type": "conference-paper",
+      "network_authors": "Alison Reid",
+      "network_authors_school": "Alison Reid [School of Biodiversity, One Health and Veterinary Medicine]",
+      "network_orcids": "0000-0001-9734-2143",
+      "network_schools": "School of Biodiversity, One Health and Veterinary Medicine",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
     },
     {
       "title": "Amino Acid—Who R You? An interactive browser-based game for learning amino acid properties",
@@ -4519,6 +4546,22 @@
       "sotl_matched_on": "keyword"
     },
     {
+      "title": "Stage 1 Programmatic Registered Report: Open Scholarship and Feedback in Applied Research/Understanding the Role of Climate Change in Applied Research: A Qualitative Registered Report",
+      "year": 2024,
+      "month": 3,
+      "day": 28,
+      "pub_date": "2024-03-28",
+      "type": "preprint",
+      "doi": "10.31234/osf.io/p8hb4",
+      "url": "https://doi.org/10.31234/osf.io/p8hb4",
+      "network_authors": "James Bartlett",
+      "network_authors_school": "James Bartlett [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0002-4191-5245",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
       "title": "An observational analysis of frailty in combination with loneliness or social isolation and their association with socioeconomic deprivation, hospitalisation and mortality among UK Biobank participants",
       "year": 2024,
       "month": 3,
@@ -5184,6 +5227,22 @@
       "sotl_matched_on": "keyword"
     },
     {
+      "title": "Exploring writer vs content focused reference in written student feedback: mixed evidence from quantitative and content analysis results",
+      "year": 2023,
+      "month": 8,
+      "day": 31,
+      "pub_date": "2023-08-31",
+      "type": "preprint",
+      "doi": "10.31234/osf.io/wbme7",
+      "url": "https://doi.org/10.31234/osf.io/wbme7",
+      "network_authors": "James Bartlett; Judith Stevenson",
+      "network_authors_school": "James Bartlett [School of Psychology and Neuroscience]; Judith Stevenson [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0002-4191-5245; 0000-0001-6222-354X",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
+    },
+    {
       "title": "Equality, Diversity & Inclusion in Anatomical Sciences",
       "year": 2023,
       "month": 8,
@@ -5245,6 +5304,22 @@
       "network_orcids": "0000-0002-8429-5154",
       "network_schools": "School of Molecular Biosciences",
       "is_sotl": false
+    },
+    {
+      "title": "A Delphi study to strengthen research methods training in undergraduate psychology programmes",
+      "year": 2023,
+      "month": 7,
+      "day": 21,
+      "pub_date": "2023-07-21",
+      "type": "preprint",
+      "doi": "10.31234/osf.io/gp9aj",
+      "url": "https://doi.org/10.31234/osf.io/gp9aj",
+      "network_authors": "James Bartlett",
+      "network_authors_school": "James Bartlett [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0002-4191-5245",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": true,
+      "sotl_matched_on": "keyword"
     },
     {
       "title": "Investigating The Impact of Public Engagement Training On Communication Skills And PE Perspectives",
@@ -7242,6 +7317,21 @@
       "network_schools": "School of Health & Wellbeing",
       "is_sotl": true,
       "sotl_matched_on": "keyword"
+    },
+    {
+      "title": "“To have been forgiven by God and those I have wronged first”: A mixed methods study on self-forgiveness",
+      "year": 2021,
+      "month": 6,
+      "day": 6,
+      "pub_date": "2021-06-06",
+      "type": "preprint",
+      "doi": "10.31234/osf.io/eca5j",
+      "url": "https://doi.org/10.31234/osf.io/eca5j",
+      "network_authors": "James Bartlett",
+      "network_authors_school": "James Bartlett [School of Psychology and Neuroscience]",
+      "network_orcids": "0000-0002-4191-5245",
+      "network_schools": "School of Psychology and Neuroscience",
+      "is_sotl": false
     },
     {
       "title": "Future Arrangements for Early Medical Abortion at Home: Consultation Analysis Report.",

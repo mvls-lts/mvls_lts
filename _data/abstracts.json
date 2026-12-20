@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-13 15:16:02 UTC",
-  "n_records": 207,
-  "n_abstracts": 170,
+  "last_updated": "2026-12-20 07:25:31 UTC",
+  "n_records": 210,
+  "n_abstracts": 173,
   "records": [
     {
       "doi": "10.1002/ase.1894",
@@ -922,6 +922,12 @@
       "source": "openalex"
     },
     {
+      "doi": "10.31234/osf.io/gp9aj",
+      "abstract": "Psychology programmes often emphasise inferential statistical tests over a solid understanding of data and research design. This imbalance may leave graduates under-equipped to effectively interpret research and employ data to answer questions. We conducted a two-round modified-Delphi to identify the research methods skills that the UK psychology community deems essential for undergraduates to learn. Participants included 103 research methods instructors, academics, students, and non-academic psychologists. Of 78 items included in the consensus process, 34 reached consensus. We coupled these results with a qualitative analysis of 707 open-ended text responses to develop nine recommendations for organisations that accredit undergraduate psychology programmes—such as the British Psychological Society (BPS). We recommend that accreditation standards emphasise (1) data skills, (2) research design, (3) descriptive statistics, (4) critical analysis, (5) qualitative methods, and (6) both parameter estimation and significance testing; as well as (7) give precedence to foundational skills, (8) promote transferable skills, and (9) create space in curricula to enable these recommendations. Our data and findings can inform modernised accreditation standards to include clearly-defined, assessable, and widely-encouraged skills that foster a competent graduate body for the contemporary world.",
+      "subjects": null,
+      "source": "crossref"
+    },
+    {
       "doi": "10.31234/osf.io/hq68s",
       "abstract": "Many initiatives to improve reproducibility incentivise replication and encourage greater transparency without directly addressing the underlying skills needed for transparent and reproducible data preparation and analysis. In this paper, we argue that training in data processing and transformation should be embedded in field-specific research methods curricula. Promoting reproducibility and open science requires not only teaching relevant values and practices, but also providing the skills needed for reproducible data analysis. Improving students’ data skills will also enhance their employability within and beyond the academic context. To demonstrate the necessity of these skills, we walk through the analysis of realistic data from a classic paradigm in experimental psychology that is often used in teaching: the Stroop Interference Task. When starting from realistic raw data, nearly 80% of the data analytic effort for this task involves skills not commonly taught—namely, importing, manipulating, and transforming tabular data. Data processing and transformation is a large and inescapable part of data analysis, and so education should strive to make the work associated with it as efficient, transparent, and reproducible as possible. We conclude by considering the challenges of embedding computational data skills training in undergraduate programmes and offer some solutions.",
       "subjects": "Scientific Computing and Data Management; Data Analysis with R; Data Visualization and Analytics",
@@ -946,6 +952,12 @@
       "source": "none"
     },
     {
+      "doi": "10.31234/osf.io/p8hb4",
+      "abstract": "This manuscript is a programmatic Registered Report that is expected to be the basis of two final manuscripts, one of which explores the feedback mechanisms applied researchers adopt in their work and the role of open scholarship in applied research, and the second that focuses upon climate change.",
+      "subjects": "Academic Publishing and Open Access; Interdisciplinary Research and Collaboration; Research, Science, and Academia",
+      "source": "openalex"
+    },
+    {
       "doi": "10.31234/osf.io/qdh25",
       "abstract": "As continued COVID-19 disruption looks likely across the world, perhaps until 2021, contingency plans are evolving in case of further disruption in the 2020-2021 academic year. This includes delivering face-to-face programmes fully-online for at least part of the upcoming academic year for new and continuing cohorts This temporary pivot will necessitate distance teaching and learning across almost every conceivable pedagogy, from fundamental degrees to professionally accredited ones. Each institution, programme, and course will have its own myriad of individualised needs , however, there is a common question that unites us all: how do we provide teaching and assessment to students in a manner that is accessible, fair, equitable, and provides the best learning whilst acknowledging the temporary nature of the Pivot? No ‘one size fits all’ solution exists and many of the choices that need to be made will be far from simple, however, this paper provides a starting point and basic principles to facilitate discussions taking place around the globe by balancing what we know from the pedagogy of online learning with the practicalities imposed by this crisis.",
       "subjects": "Higher Education Practises and Engagement; Online and Blended Learning; Higher Education Learning Practices",
@@ -962,6 +974,12 @@
       "abstract": "Trichotillomania (hair pulling disorder) is characterized by the recurrent and repetitive pulling of one’s own hair, often resulting in distress for the individual. Being able to accurately measure trichotillomania is essential for understanding hair pulling and developing interventions to decrease pulling. Most current assessment measures are unsituated, asking an individual to assess their pulling by abstracting across unspecified life situations to construct overarching impressions. This abstraction process can potentially lead to inaccurate judgements that ignore important sources of situational variance. We used the Situated Assessment Method (SAM²) to develop a situated psychometric instrument for assessing trichotillomania: the SAM2 Trichotillomania Assessment Instrument (SAM2 TAI). Using the SAM2 TAI, participants in two studies (n = 117 and n = 99) evaluated 52 situations for pulling frequency and urge strength, along with a set of processes known to influence pulling (e.g., external triggers, reduction of negative emotion, situational control, emotion regulation). As expected, large reliable individual differences emerged across these measures of trichotillomania, together with substantial situational effects and situation by individual interactions. High levels of construct and content validity were also observed, demonstrating that the SAM2 TAI provides meaningful assessments of constructs associated with trichotillomania. Prediction of trichotillomania at both the group and individual levels supported theoretical models of trichotillomania in the literature, while establishing individual prediction profiles that varied widely. Interestingly, the SAM2 TAI was only moderately related to a well-established unsituated measure of trichotillomania, the MGH-HPS, indicating that situated and unsituated measures capture different information.",
       "subjects": "Obsessive-Compulsive Spectrum Disorders; Sexuality, Behavior, and Technology",
       "source": "openalex"
+    },
+    {
+      "doi": "10.31234/osf.io/wbme7",
+      "abstract": "Emotional reaction to negative academic feedback can be a barrier to students’ engagement with feedback. One factor that may impact students’ emotional response is whether feedback addresses the student (e.g., “Your writing”) or the content (e.g., “The writing”). This exploratory study investigated how form of address in feedback impacts emotional reaction. Student participants (N=106) read simulated feedback statements that varied according to reference type (pronominal “your”, neutral “the”) and feedback polarity (positive, negative) and provided ratings for emotional response, as well as attention paid to, and usefulness. An open response question queried participants’ perceptions regarding personal or neutral address in feedback. There was no significant effect of reference type on quantitative feedback ratings for emotion, attention, or usefulness, but qualitative content analysis revealed that half the sample preferred neutral address, largely to mitigate the emotional impact of negative feedback. Feedback polarity had a consistent significant effect where students perceived positive feedback as higher in happy emotion and usefulness compared to negative feedback. A more nuanced pattern for attention showed a small decrease in attention for positive compared to negative feedback for neutral references. Our results inform practice in terms of how written feedback can be framed to facilitate engagement.",
+      "subjects": null,
+      "source": "crossref"
     },
     {
       "doi": "10.3138/jvme-2020-0052",
